@@ -1,6 +1,6 @@
 # Hello 👋, I'm João Lucas Reis
 
-🚀 **Junior Software Engineer | Java & Python**
+🚀 **Software Engineer | Python**
 🇧🇷 Brazil · Building products that scale, last, and deliver real value.
 
 ---
