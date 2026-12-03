@@ -1,13 +1,13 @@
-# Olá 👋, eu sou João Lucas Reis 
+# Hello 👋, I'm João Lucas Reis
 
-🚀 **Engenheiro de Software Junior | Java & Python**
-🇧🇷 Brasil · Construindo produtos que escalam, duram e geram valor real.
+🚀 **Junior Software Engineer | Java & Python**
+🇧🇷 Brazil · Building products that scale, last, and deliver real value.
 
 ---
 
-## 🌐 Onde me encontrar
+## 🌐 Where to Find Me
 
-[![Portifólio](https://img.shields.io/badge/portif%C3%B3lio-Jo%C3%A3o%20Reis-purple?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://lucsreis8.github.io/Portif-lio/)
+[![Portfolio](https://img.shields.io/badge/portfolio-Jo%C3%A3o%20Reis-purple?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://lucsreis8.github.io/Portif-lio/)
 [![GitHub](https://img.shields.io/badge/GitHub-lucsreis8-181717?style=for-the-badge&logo=github)](https://github.com/lucsreis8)
 [![Instagram](https://img.shields.io/badge/Instagram-@joaoreis.ofc-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/joaoreis.ofc)
 [![TikTok](https://img.shields.io/badge/TikTok-@joaoreis_ofc-000000?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@joaoreis_ofc)
@@ -15,23 +15,21 @@
 
 ---
 
-## 🧠 O que eu faço
+## 🧠 What I Do
 
-
--   💻 Desenvolvimento Web & Aplicações
--   ⚡ HTML, CSS, JavaScript & Soluções Personalizadas
--   🧩 Arquitetura Limpa & Código Organizado
--   🔐 APIs, Autenticação & Segurança
--   🚀 Performance & Experiência do Usuário
--   🤖 Automação & Integrações
--   📊 Dashboards & Sistemas Interativos
--   🌐 Criação de Sites & Projetos Digitais
--   🎯 Aprendizado Contínuo & Evolução como Desenvolvedor
-
+- 💻 Web Development & Applications
+- ⚡ HTML, CSS, JavaScript & Custom Solutions
+- 🧩 Clean Architecture & Organized Code
+- 🔐 APIs, Authentication & Security
+- 🚀 Performance & User Experience
+- 🤖 Automation & Integrations
+- 📊 Dashboards & Interactive Systems
+- 🌐 Website Development & Digital Projects
+- 🎯 Continuous Learning & Growth as a Developer
 
 ---
 
-## 🛠️ Tecnologias que utilizo
+## 🛠️ Technologies I Use
 
 ### Frontend
 
@@ -47,7 +45,7 @@
 ![Java](https://img.shields.io/badge/java-red?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Node.JS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
 
-### DevOps & Ferramentas
+### DevOps & Tools
 
 ![VS Code](https://img.shields.io/badge/VS%20CODE-blue?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
@@ -56,13 +54,14 @@
 ![Insomnia](https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&logo=insomnia)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
 
+---
 
+## 💡 My Philosophy
 
-## 💡 Minha Filosofia
-
-> _"Cada problema é uma oportunidade para criar algo melhor."_
+> _"Every problem is an opportunity to create something better."_
 
 ---
 
-⭐ Se você curte o meu trabalho, considere dar uma estrela em algum repositório
-🤝 Sempre aberto a colaborações, parcerias e ideias inovadoras
+⭐ If you enjoy my work, consider giving a star to one of my repositories.
+
+🤝 Always open to collaborations, partnerships, and innovative ideas.
