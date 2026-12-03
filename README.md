@@ -7,7 +7,7 @@
 
 ## 🌐 Where to Find Me
 
-[![Portfolio](https://img.shields.io/badge/portfolio-Jo%C3%A3o%20Reis-purple?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://lucsreis8.github.io/Portifolio/)
+[![Portfolio](https://img.shields.io/badge/portfolio-Jo%C3%A3o%20Reis-purple?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://lucsreis8.github.io/portifolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-lucsreis8-181717?style=for-the-badge&logo=github)](https://github.com/lucsreis8)
 [![Instagram](https://img.shields.io/badge/Instagram-@joaoreiisx-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/joaoreiisx)
 [![TikTok](https://img.shields.io/badge/TikTok-@joaoreiisx-000000?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@joaoreiisx)
