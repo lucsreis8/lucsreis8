@@ -10,7 +10,7 @@
 [![Portfolio](https://img.shields.io/badge/portfolio-Jo%C3%A3o%20Reis-purple?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://lucsreis8.github.io/Portifolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-lucsreis8-181717?style=for-the-badge&logo=github)](https://github.com/lucsreis8)
 [![Instagram](https://img.shields.io/badge/Instagram-@joaoreiisx-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/joaoreiisx)
-[![TikTok](https://img.shields.io/badge/TikTok-@joaoreis_ofc-000000?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@joaoreiisx)
+[![TikTok](https://img.shields.io/badge/TikTok-@joaoreiisx-000000?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@joaoreiisx)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Reis-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lucsreiisx/)
 
 ---
